@@ -1,0 +1,6 @@
+{
+  "name": "Code Web Builder",
+  "description": "An interactive, elegant client-side editor for writing, editing, and running HTML, CSS, and JavaScript with beautiful live live-rendering previews and templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
